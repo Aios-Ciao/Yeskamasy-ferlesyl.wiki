@@ -2,44 +2,44 @@ Detail information of mnemonics.
 Mnemonic with asterisk in below list are unfixed specification.
 
 # 移動命令
-## [[krz / kRz|krz]]
+## [[krz / kRz|Mnemonic-krz]]
 即値/レジスタ/メモリの値を、レジスタ/メモリに転送(複製)します。
-## [[malkrz / malkRz|malkrz]]
+## [[malkrz / malkRz|Mnemonic-malkrz]]
 フラグレジスタがセットされている場合にkrz/kRz動作を行います。
-## [[inj|inj]]
+## [[inj|Mnemonic-inj]]
 １つの即値と１つのレジスタ/メモリの値、または２つのレジスタ/メモリの値を、それぞれレジスタ/メモリに同時に複製します。
 
 # 算術命令
-## [[ata|ata]]
+## [[ata|Mnemonic-ata]]
 即値/レジスタ/メモリの値を、レジスタ/メモリの値に対して加算します。
-## [[nta|nta]]
+## [[nta|Mnemonic-nta]]
 即値/レジスタ/メモリの値を、レジスタ/メモリの値に対して減算します。
-## [[lat|lat]]
+## [[lat|Mnemonic-lat]]
 即値/レジスタ/メモリの値を、レジスタ/メモリの値に対して乗算します。符号無しとして扱います。
-## [[latsna|latsna]]
+## [[latsna|Mnemonic-latsna]]
 即値/レジスタ/メモリの値を、レジスタ/メモリの値に対して乗算します。符号付きとして扱います。
 ## kak
 即値/レジスタ/メモリの値を、レジスタ/メモリの値に対して除算します。現在未定義です。
 
-## [[ada|ada]]
+## [[ada|Mnemonic-ada]]
 即値/レジスタ/メモリの値を、レジスタ/メモリの値に対してビットごとにAND演算します。
-## [[ekc|ekc]]
+## [[ekc|Mnemonic-ekc]]
 即値/レジスタ/メモリの値を、レジスタ/メモリの値に対してビットごとにOR演算します。
-## [[nac|nac]]
+## [[nac|Mnemonic-nac]]
 即値/レジスタ/メモリの値を、レジスタ/メモリの値に対してビットごとに反転します。
-## [[dal|dal]]
+## [[dal|Mnemonic-dal]]
 即値/レジスタ/メモリの値を、レジスタ/メモリの値に対してビットごとにXNOR演算します。
-## [[dto|dto]]
+## [[dto|Mnemonic-dto]]
 即値/レジスタ/メモリの値の量だけレジスタ/メモリの値を論理右シフトします。
-## [[dtosna|dtosna]]
+## [[dtosna|Mnemonic-dtosna]]
 即値/レジスタ/メモリの値の量だけレジスタ/メモリの値を算術右シフトします。
-## [[dro / dRo|dro]]
+## [[dro / dRo|Mnemonic-dro]]
 即値/レジスタ/メモリの値の量だけレジスタ/メモリの値を左シフトします。
 
 # 比較命令
 即値/レジスタ/メモリの値1とレジスタ/メモリの値2を比較し、条件成立時にフラグレジスタをセットします。
-## [[fi ～ cond|fi]]
+## [[fi ～ cond|Mnemonic-fi]]
 
 # その他
-## [[fen|fen]]
+## [[fen|Mnemonic-fen]]
 処理は行いません。次の命令から実行を継続します。
