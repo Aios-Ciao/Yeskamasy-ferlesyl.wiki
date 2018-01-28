@@ -1,0 +1,38 @@
+** inj
+irzarst ileceonj
+
+*** 文法
+|'c'i|inj dest destsrc src|
+|'i'c|inj src destsrc dest|
+
+指定可能なアドレッシングモード
+
+||src|destsrc|dest|
+|即値|○|×|×|
+|レジスタ直接|○|○|○|
+|レジスタ間接|○|○|○|
+|レジスタインデックス付きレジスタ間接|○|○|○|
+
+ディスプレイスメント付きレジスタ間接は複数命令に分割して記述してください。
+
+*** オペレーション
+オペランドにレジスタを指定した場合
+ #+BEGIN_EXAMPLE
+    int temp;
+    temp = destsrc;
+    dest = temp;
+    destsrc = src;
+#+END_EXAMPLE
+オペランドのアドレッシングモードが間接参照の場合
+ #+BEGIN_EXAMPLE
+    int temp;
+    temp = *destsrc;
+    *dest = temp;
+    *destsrc = *src;
+#+END_EXAMPLE
+
+*** フラグ変化
+フラグの変化はありません。
+
+*** オペコード
+[[inj|Opecode-inj]]
