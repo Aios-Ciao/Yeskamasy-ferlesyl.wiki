@@ -5,7 +5,8 @@ is Interpreter-Assembler set.
 * [[Addressing_mode]] アドレッシングモード
 * [[Opecodes]]　実行される命令
 * [[Mnemonic]]　アセンブラソースに記述する命令
-* [[Cmmand]]　インタプリタ操作用のコマンド
+* [[Command]]　インタプリタ操作用のコマンド
+* [[Directive]]　アセンブルへの指示命令
 
 ## Specification
 * [[File format]]　ファイルフォーマット
