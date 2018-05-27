@@ -10,7 +10,7 @@ is Interpreter-Assembler set.
 
 ## Specification
 * [[File format]]　ファイルフォーマット
-* [[interpreter]]　インタプリタ仕様
+* [[Interpreter]]　インタプリタ実行系仕様
 
 ## Misc
 * [[Sandbox]]　設計検討などチラシの裏的なメモ帳
